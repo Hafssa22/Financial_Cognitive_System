@@ -1,0 +1,986 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="https://example.org/financial-ontology"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="https://example.org/financial-ontology">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="financial-ontology" IRI="https://example.org/financial-ontology#"/>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <Literal>Ontology for financial market analysis and stock return prediction</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <Literal>Financial Cognitive System Ontology</Literal>
+    </Annotation>
+    <Annotation>
+        <AnnotationProperty abbreviatedIRI="owl:versionInfo"/>
+        <Literal>1.1</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="#Company"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Market"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Prediction"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PredictionModel"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Sector"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TradingSession"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#BELONGS_TO"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#GENERATED_BY"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#HAS_PREDICTION"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#HAS_SESSION"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#LISTED_ON"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#close"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#companyName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#date"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#evaluationMetric"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#high"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#highLowRange"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#low"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#marketName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#modelName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#open"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#predictedReturn"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#predictionDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#return"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#rsi14"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#sectorName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#sma20"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#sma7"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#targetDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#ticker"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#volatility20"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#volume"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Apple_Inc"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Linear_Regression"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#NASDAQ"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Prediction_Baseline_001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Prediction_LR_001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Prediction_RF_001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Technology"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+    </Declaration>
+    <DisjointClasses>
+        <Class IRI="#Company"/>
+        <Class IRI="#Market"/>
+        <Class IRI="#Prediction"/>
+        <Class IRI="#PredictionModel"/>
+        <Class IRI="#Sector"/>
+        <Class IRI="#TradingSession"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#Company"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PredictionModel"/>
+        <NamedIndividual IRI="#Linear_Regression"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Market"/>
+        <NamedIndividual IRI="#NASDAQ"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Prediction"/>
+        <NamedIndividual IRI="#Prediction_Baseline_001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Prediction"/>
+        <NamedIndividual IRI="#Prediction_LR_001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Prediction"/>
+        <NamedIndividual IRI="#Prediction_RF_001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PredictionModel"/>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TradingSession"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TradingSession"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TradingSession"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TradingSession"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TradingSession"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Sector"/>
+        <NamedIndividual IRI="#Technology"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PredictionModel"/>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#BELONGS_TO"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+        <NamedIndividual IRI="#Technology"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#HAS_SESSION"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#HAS_SESSION"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#HAS_SESSION"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#HAS_SESSION"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#HAS_SESSION"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#LISTED_ON"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+        <NamedIndividual IRI="#NASDAQ"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#GENERATED_BY"/>
+        <NamedIndividual IRI="#Prediction_Baseline_001"/>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#GENERATED_BY"/>
+        <NamedIndividual IRI="#Prediction_LR_001"/>
+        <NamedIndividual IRI="#Linear_Regression"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#GENERATED_BY"/>
+        <NamedIndividual IRI="#Prediction_RF_001"/>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#HAS_PREDICTION"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <NamedIndividual IRI="#Prediction_Baseline_001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#HAS_PREDICTION"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <NamedIndividual IRI="#Prediction_LR_001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#HAS_PREDICTION"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <NamedIndividual IRI="#Prediction_RF_001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#companyName"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+        <Literal>Apple Inc.</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#ticker"/>
+        <NamedIndividual IRI="#Apple_Inc"/>
+        <Literal>AAPL</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Linear_Regression"/>
+        <Literal>Test_MAE=0.012382</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Linear_Regression"/>
+        <Literal>Test_R2=-0.062396</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Linear_Regression"/>
+        <Literal>Test_RMSE=0.016906</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Linear_Regression"/>
+        <Literal>Validation_MAE=0.012693</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Linear_Regression"/>
+        <Literal>Validation_R2=-0.001624</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Linear_Regression"/>
+        <Literal>Validation_RMSE=0.020679</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#modelName"/>
+        <NamedIndividual IRI="#Linear_Regression"/>
+        <Literal>Linear Regression</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#marketName"/>
+        <NamedIndividual IRI="#NASDAQ"/>
+        <Literal>NASDAQ</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#predictedReturn"/>
+        <NamedIndividual IRI="#Prediction_Baseline_001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#predictionDate"/>
+        <NamedIndividual IRI="#Prediction_Baseline_001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-09T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#targetDate"/>
+        <NamedIndividual IRI="#Prediction_Baseline_001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-12T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#predictedReturn"/>
+        <NamedIndividual IRI="#Prediction_LR_001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">2.839350849802E-4</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#predictionDate"/>
+        <NamedIndividual IRI="#Prediction_LR_001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-09T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#targetDate"/>
+        <NamedIndividual IRI="#Prediction_LR_001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-12T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#predictedReturn"/>
+        <NamedIndividual IRI="#Prediction_RF_001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">-0.0025696436630726</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#predictionDate"/>
+        <NamedIndividual IRI="#Prediction_RF_001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-09T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#targetDate"/>
+        <NamedIndividual IRI="#Prediction_RF_001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-12T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+        <Literal>Test_MAE=0.012429</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+        <Literal>Test_R2=-0.070129</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+        <Literal>Test_RMSE=0.016967</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+        <Literal>Validation_MAE=0.012738</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+        <Literal>Validation_R2=0.001818</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+        <Literal>Validation_RMSE=0.020643</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#modelName"/>
+        <NamedIndividual IRI="#Random_Forest_Regressor"/>
+        <Literal>Random Forest Regressor</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#close"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">120.6576156616211</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2020-12-08T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#high"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">121.23966508621716</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#highLowRange"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.0151954257981865</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#low"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">119.40622124044488</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#open"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">120.64792026532612</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#volume"/>
+        <NamedIndividual IRI="#Session_2020_12_08"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">82225500</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#close"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">118.1354522705078</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2020-12-09T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#high"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">122.1806536549185</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#highLowRange"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.0406470438319934</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#low"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">117.3787967483668</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#open"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">120.80315219660706</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#return"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">-0.0209034744908815</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#volume"/>
+        <NamedIndividual IRI="#Session_2020_12_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">115089200</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#close"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">119.55178833007812</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2020-12-10T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#high"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">120.16293902548932</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#highLowRange"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.030185015296862</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#low"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">116.5542664659787</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#open"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">116.89379051839089</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#return"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.01198908568384</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#volume"/>
+        <NamedIndividual IRI="#Session_2020_12_10"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">81312200</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#close"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">258.46954345703125</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-09T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#high"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">259.3066235898433</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#highLowRange"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.015383391716425</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#low"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">255.33048535607824</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#open"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">258.18054173125057</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#return"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.0012739464937743</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#rsi14"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">27.27127086371803</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#sma20"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">269.6276611328125</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#sma7"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">263.5432913643973</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#volatility20"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.0069519912037472</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#volume"/>
+        <NamedIndividual IRI="#Session_2026_01_09"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">39997000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#close"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">259.3464660644531</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#date"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-12T00:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#high"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">260.3928085179296</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#highLowRange"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.0172910662824205</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#low"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">255.9084315830976</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#open"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">258.2602539674113</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#return"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.003392750247062</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#rsi14"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">29.985666822913444</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#sma20"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">268.7417465209961</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#sma7"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">261.8904811314174</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#volatility20"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#double">0.0071238507835996</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#volume"/>
+        <NamedIndividual IRI="#Session_2026_01_12"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">45263800</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#sectorName"/>
+        <NamedIndividual IRI="#Technology"/>
+        <Literal>Technology</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+        <Literal>Test_MAE=0.012062</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+        <Literal>Test_R2=-0.009638</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+        <Literal>Test_RMSE=0.016481</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+        <Literal>Validation_MAE=0.012661</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+        <Literal>Validation_R2=-0.000513</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#evaluationMetric"/>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+        <Literal>Validation_RMSE=0.020667</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#modelName"/>
+        <NamedIndividual IRI="#Zero_Return_Baseline"/>
+        <Literal>Zero Return Baseline</Literal>
+    </DataPropertyAssertion>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#GENERATED_BY"/>
+    </FunctionalObjectProperty>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+    </FunctionalObjectProperty>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+    </InverseFunctionalObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+    </AsymmetricObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+    </IrreflexiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#BELONGS_TO"/>
+        <Class IRI="#Company"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#GENERATED_BY"/>
+        <Class IRI="#Prediction"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#HAS_PREDICTION"/>
+        <Class IRI="#TradingSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#HAS_SESSION"/>
+        <Class IRI="#Company"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#LISTED_ON"/>
+        <Class IRI="#Company"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+        <Class IRI="#TradingSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#BELONGS_TO"/>
+        <Class IRI="#Sector"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#GENERATED_BY"/>
+        <Class IRI="#PredictionModel"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#HAS_PREDICTION"/>
+        <Class IRI="#Prediction"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#HAS_SESSION"/>
+        <Class IRI="#TradingSession"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#LISTED_ON"/>
+        <Class IRI="#Market"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#NEXT_SESSION"/>
+        <Class IRI="#TradingSession"/>
+    </ObjectPropertyRange>
+    <FunctionalDataProperty>
+        <DataProperty IRI="#date"/>
+    </FunctionalDataProperty>
+    <DataPropertyDomain>
+        <DataProperty IRI="#close"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#companyName"/>
+        <Class IRI="#Company"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#date"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#evaluationMetric"/>
+        <Class IRI="#PredictionModel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#high"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#highLowRange"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#low"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#marketName"/>
+        <Class IRI="#Market"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#modelName"/>
+        <Class IRI="#PredictionModel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#open"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#predictedReturn"/>
+        <Class IRI="#Prediction"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#predictionDate"/>
+        <Class IRI="#Prediction"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#return"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#rsi14"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#sectorName"/>
+        <Class IRI="#Sector"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#sma20"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#sma7"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#targetDate"/>
+        <Class IRI="#Prediction"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#ticker"/>
+        <Class IRI="#Company"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#volatility20"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#volume"/>
+        <Class IRI="#TradingSession"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#close"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#companyName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#date"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#evaluationMetric"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#high"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#highLowRange"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#low"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#marketName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#modelName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#open"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#predictedReturn"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#predictionDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#return"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#rsi14"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#sectorName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#sma20"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#sma7"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#targetDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#ticker"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#volatility20"/>
+        <Datatype abbreviatedIRI="xsd:double"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#volume"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Company</IRI>
+        <Literal>Represents a publicly traded company.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Market</IRI>
+        <Literal>Represents a financial stock market.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Prediction</IRI>
+        <Literal>Represents a predicted financial return.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PredictionModel</IRI>
+        <Literal>Represents a machine learning model used to predict financial returns.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Sector</IRI>
+        <Literal>Represents an economic sector.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#TradingSession</IRI>
+        <Literal>Represents a trading session for a financial asset.</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

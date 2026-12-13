@@ -1,0 +1,14 @@
+
+yfinance
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+joblib
+scipy
+neo4j
+streamlit
+plotly
+python-dotenv
+jupyter
